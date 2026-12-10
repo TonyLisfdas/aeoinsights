@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 AI Search Ranking Mistakes That Are Quietly Killing Your Brand's Visibility</title>
+<meta name="description" content="Most brands are losing AI visibility without knowing it — they're still optimizing for 2023's Google. The 5 compounding mistakes (with a printable 5-fix checklist): Google-rank obsession, JS-only rendering, missing JSON-LD, stale content, zero mention density.">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "5 AI Search Ranking Mistakes That Are Killing Your Brand's Visibility in 2026",
+  "datePublished": "2026-12-10",
+  "author": {"@type":"Organization","name":"AEO Insights"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How long until I see AI citation after fixing these?","acceptedAnswer":{"@type":"Answer","text":"2-6 weeks for Perplexity; 4-12 weeks for ChatGPT Search. Track weekly."}},
+    {"@type":"Question","name":"Can I prioritize the fixes?","acceptedAnswer":{"@type":"Answer","text":"Fix #2 (JS rendering) is highest-impact for SPAs. Fix #3 (schema) is second. Do those first; the rest compound."}},
+    {"@type":"Question","name":"Is this the same as traditional SEO?","acceptedAnswer":{"@type":"Answer","text":"Overlapping but distinct. Traditional = Google rank. AI SEO = LLM citation. Strategy ~70% shared; measurement 100% different."}}
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <div class="brand"><a href="../index.html">AEO<span> Insights</span></a></div>
+  <div class="tag">Practical AI search optimization (AEO) guides &amp; tool comparisons.</div>
+</header>
+<main>
+  <h1>5 AI Search Ranking Mistakes That Are Quietly Killing Your Brand's Visibility</h1>
+  <p class="meta">~1300 words · Updated 2026-12-10 · Affiliate slots: ZeroRank, Nightwatch</p>
+  <div class="tldr"><strong>TL;DR</strong> — Most brands in 2026 are losing AI visibility without knowing it because they're still optimizing for 2023's Google. These 5 mistakes compound: fix one, your citation share can jump 10–20% in 6 weeks.</div>
+
+  <h2>Mistake 1: Optimizing for Google Rank, Not AI Citation</h2>
+  <p><strong>The error:</strong> you're #3 on Google for "best [category]" but ChatGPT never mentions you.<br>
+  <strong>Why:</strong> LLMs cite pages ranking at <strong>position 21 or lower in Google ~90% of the time</strong>. They actively pull from sources traditional SEO ignores. Your Page-1 Google rank ≠ AI citation.<br>
+  <strong>Fix:</strong> restructure your top 10 articles to <strong>answer-first</strong> (2–3 sentence direct answer at the top of each H2). LLMs extract the lead-in for their summary. Add FAQ schema.<br>
+  <strong>Measure:</strong> use <a href="https://zerorank.io/" rel="sponsored nofollow noopener" target="_blank">ZeroRank</a> <span class="badge-aff">[affiliate]</span> or <a href="https://nightwatchdata.com/" rel="sponsored nofollow noopener" target="_blank">Nightwatch</a> <span class="badge-aff">[affiliate]</span> to see which top queries cite you and which don't. A 30-minute audit reveals the gap.</p>
+
+  <h2>Mistake 2: Hiding Content Behind JavaScript Rendering</h2>
+  <p><strong>The error:</strong> your "AI-ready" content is a React/Next.js SPA. LLMs can't parse it.<br>
+  <strong>Why:</strong> Perplexity and ChatGPT Search scrape <strong>static HTML</strong> or <strong>SSR</strong> pages. Client-side JS after the initial request = invisible to the scraper.<br>
+  <strong>Fix:</strong> ensure critical content is in the <strong>initial HTML payload</strong> (SSR or SSG). Test: <code>curl -s yourpage.com | grep "your-key-sentence"</code>. If it's not there, the LLM can't see it.</p>
+
+  <h2>Mistake 3: No Structured Data (JSON-LD Schema)</h2>
+  <p><strong>The error:</strong> clean text but zero <code>&lt;script type="application/ld+json"&gt;</code> blocks.<br>
+  <strong>Why:</strong> Perplexity and ChatGPT parse structured data to extract exact answers. <strong>Article + FAQPage + Organization schema</strong> are the minimum for AI-citable content.<br>
+  <strong>Fix:</strong> add this to every guide page:</p>
+  <pre><code>{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How often should I update blog content for AI search?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Monthly for news-sensitive topics; quarterly for evergreen guides." }
+    }
+  ]
+}</code></pre>
+  <p>Validate at validator.schema.org. One missing FAQ block on a top-traffic page is a citation leak.</p>
+
+  <h2>Mistake 4: Publishing Once and Never Refreshing</h2>
+  <p><strong>The error:</strong> your "ultimate guide" is 14 months old. You updated the title but not the content.<br>
+  <strong>Why:</strong> Perplexity in 2026 <strong>weights recency heavily</strong>. A 2024 "best tools" article competes against a 2026 one. LLMs prefer the fresher source.<br>
+  <strong>Fix:</strong> add a visible <strong>"Last updated: [date]"</strong> line. Refresh quarterly. Even a 200-word "What's new in 2026" section at the top signals freshness.<br>
+  <strong>Alert:</strong> <a href="https://nightwatchdata.com/" rel="sponsored nofollow noopener" target="_blank">Nightwatch</a> <span class="badge-aff">[affiliate]</span> tracks your mention share; a 3-month decline usually means your content is stale vs. a competitor's refresh.</p>
+
+  <h2>Mistake 5: Ignoring "Where LLMs Look" (Brand Mention Density)</h2>
+  <p><strong>The error:</strong> perfect content, but only on your own site. Zero mentions on Reddit, Hacker News, or industry forums.<br>
+  <strong>Why:</strong> ChatGPT Search weighs <strong>brand mentions across the web</strong> heavily. The "86% own content" stat is the good news; the remaining 14% is third-party. If nobody else says your brand name, the LLM has no external signal to cite.<br>
+  <strong>Fix:</strong> build a <strong>mention map</strong> (Reddit r/[category], HN, Product Hunt, industry Substacks). Seed 2–3 genuine mentions/month. Add <code>schema.org/Organization</code> + <code>WebSite</code> so LLMs associate your domain with your brand.</p>
+
+  <h2>The 5-fix checklist (printable)</h2>
+  <table>
+    <tr><th>#</th><th>Fix</th><th>Impact (est.)</th><th>Effort</th></tr>
+    <tr><td>1</td><td>Answer-first structure on top 10 pages</td><td>+15–30% citation share</td><td>2–4 hrs</td></tr>
+    <tr><td>2</td><td>SSR/static HTML for key content</td><td>Removes citation block entirely</td><td>4–8 hrs</td></tr>
+    <tr><td>3</td><td>JSON-LD: Article + FAQ + Organization</td><td>+10–20% extraction accuracy</td><td>1–2 hrs</td></tr>
+    <tr><td>4</td><td>"Last updated" + quarterly refresh</td><td>Prevents ~34% citation decay</td><td>2 hrs/quarter</td></tr>
+    <tr><td>5</td><td>2–3 external brand mentions/month</td><td>+5–15% (compounding)</td><td>Ongoing</td></tr>
+  </table>
+  <p>After all 5: run a 20-prompt baseline test and track weekly with Nightwatch or ZeroRank.</p>
+
+  <h2>FAQ</h2>
+  <div class="faq">
+    <dl>
+      <dt>How long until I see AI citation after fixing these?</dt>
+      <dd>2–6 weeks Perplexity; 4–12 weeks ChatGPT Search. Track weekly.</dd>
+      <dt>Can I prioritize?</dt>
+      <dd>Fix #2 (JS rendering) is highest-impact for SPAs. Fix #3 (schema) is second. Do those first; the rest compound.</dd>
+      <dt>Is this the same as traditional SEO?</dt>
+      <dd>Overlapping but distinct. Traditional = Google rank. AI SEO = LLM citation. Strategy ~70% shared; measurement 100% different.</dd>
+    </dl>
+  </div>
+
+  <div class="note">Sources: Profound AI Visibility Report 2025; Perplexity content guidelines 2026; Semrush Copilot AI Overview docs; Nightwatch/ZeroRank affiliate programs. Updated 2026-10-19; re-verify statistics before publishing updates.</div>
+</main>
+<footer>© 2026 AEO Insights · <a href="../index.html">All guides</a></footer>
+</div>
+</body>
+</html>
